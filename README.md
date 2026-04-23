@@ -14,6 +14,9 @@ Developer-focused Markdown editor for real-time preview using the GitHub Markdow
 
 [https://github-markdown.vercel.app](https://github-markdown.vercel.app)
 
+<img width="1200" height="630" alt="project-4" src="https://github.com/user-attachments/assets/03e1c6f8-1a2d-49ed-9b01-7acec412d8db" />
+
+
 ## Features
 
 - **Official GitHub Rendering**: Uses the GitHub API (`/markdown`) for authentic GitHub Flavored Markdown (GFM) rendering.
